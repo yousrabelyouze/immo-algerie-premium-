@@ -1,0 +1,38 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&family=Readex+Pro:wght@300;400;500;600&family=Montserrat:wght@400;600&display=swap');
+
+@theme {
+  --font-sans: "Readex Pro", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Cairo", sans-serif;
+  --font-mono: "Montserrat", monospace;
+
+  --color-primary: #1A3C5E;
+  --color-secondary: #C8960C;
+  --color-accent: #E8F0F7;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply bg-[#F8F9FA] text-[#1C1C1C] font-sans;
+  }
+
+  [dir="rtl"] {
+    font-family: "Cairo", sans-serif;
+  }
+}
+
+.glass {
+  @apply bg-white/80 backdrop-blur-md border border-white/20;
+}
+
+.section-padding {
+  @apply py-16 md:py-24;
+}
+
+.container-custom {
+  @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+}
